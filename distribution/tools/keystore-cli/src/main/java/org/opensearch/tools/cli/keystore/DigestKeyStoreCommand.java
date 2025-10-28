@@ -44,7 +44,7 @@ import java.util.HexFormat;
 import java.util.List;
 
 /**
- * A subcommand for the keystore cli which adds a string setting.
+ * A subcommand for the keystore cli which return sha256 digest of setting value.
  */
 class DigestKeyStoreCommand extends BaseKeyStoreCommand {
 
